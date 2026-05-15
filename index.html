@@ -1,12 +1,45 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-Hant">
 <head>
-    <title>my website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的個人空間</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --accent-color: #f43f5e;
+            --text-color: #1f2937;
+            --bg-color: #f3f4f6;
+        }
+
+        
+    </style>
 </head>
 <body>
-    <h1>welcome</h1>
-    <p>this is my website</p>
-    <p>123456</p>
-</body>
 
+    <nav>
+        <div class="logo">MY PAGE</div>
+        <ul>
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="photo.html">影像</a></li>
+            <li><a href="about.html">關於我</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        
+        <!-- 1. 首頁 -->
+        <section id="home" class="active">
+            <div class="hero">
+                <h1>歡迎來到我的網站</h1>
+                <p>這是一個用程式碼打造的空間。</p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2026 SHIUE
+    </footer>
+</body>
 </html>
